@@ -62,7 +62,7 @@
 	db.table('user').groupBy(['a', 'b', 'c'])
 	db.table('user').groupBy('count').having('count', '>', 100)
 
-##聚合方法
+## 聚合方法
 ### count
 	db.table('user').count()
 ### min
